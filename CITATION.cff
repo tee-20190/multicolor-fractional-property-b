@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this verification code, witness data, or manuscript, please cite it as below."
+type: software
+title: "A Uniform Lower Bound for Fractional, Multicolour, Panchromatic, and Equitable Hypergraph Colouring"
+authors:
+  - family-names: Shanahan
+    given-names: Thomas
+    affiliation: Independent
+    orcid: "https://orcid.org/0009-0002-8914-5603"
+repository-code: "https://github.com/tee-20190/multicolor-fractional-property-b"
+license: MIT
+keywords:
+  - extremal combinatorics
+  - Property B
+abstract: >-
+  Each vertex receives a subset of colours. Every edge must have empty common intersection. The paper treats uniform palettes through the tenth root of the edge size and studies panchromatic and equitable variants. Code is licensed under MIT. Documentation and data are licensed under CC BY 4.0. The manuscript is copyright Thomas Shanahan, all rights reserved.
