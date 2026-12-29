@@ -7,6 +7,10 @@ authors:
     given-names: Thomas
     affiliation: Independent
     orcid: "https://orcid.org/0009-0002-8914-5603"
+version: "1.0.0"
+doi: "10.5281/zenodo.25735690"
+commit: "cdc9a5c51c77732421c19d93d6103dea8fcb2e25"
+date-released: "2026-12-29"
 repository-code: "https://github.com/tee-20190/multicolor-fractional-property-b"
 license: MIT
 keywords:

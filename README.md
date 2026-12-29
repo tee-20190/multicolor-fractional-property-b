@@ -2,6 +2,8 @@
 
 Thomas Shanahan · [ORCID 0009-0002-8914-5603](https://orcid.org/0009-0002-8914-5603)
 
+Archived release [v1.0.0](https://github.com/tee-20190/multicolor-fractional-property-b/releases/tag/v1.0.0) · DOI [10.5281/zenodo.25735690](https://doi.org/10.5281/zenodo.25735690) · commit `cdc9a5c51c77732421c19d93d6103dea8fcb2e25`
+
 Each vertex receives a subset of colours. Every edge must have empty common intersection. The paper treats uniform palettes through the tenth root of the edge size and studies panchromatic and equitable variants.
 
 [Read the manuscript](paper.md) · [LaTeX source](src/paper.tex) · [Verification guide](code/VERIFICATION_README.md) · [Lean status](lean/README.md)
